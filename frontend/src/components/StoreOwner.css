@@ -1,0 +1,346 @@
+/* Store Owner Dashboard Styles */
+.store-owner-dashboard {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.dashboard-header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logout-btn {
+  padding: 0.5rem 1rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+.dashboard-nav {
+  background-color: #34495e;
+  display: flex;
+  padding: 0;
+}
+
+.dashboard-nav button {
+  padding: 1rem 1.5rem;
+  background: none;
+  border: none;
+  color: #ecf0f1;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dashboard-nav button:hover {
+  background-color: #2c3e50;
+}
+
+.dashboard-nav button.active {
+  background-color: #3498db;
+  font-weight: bold;
+}
+
+.dashboard-content {
+  padding: 2rem;
+}
+
+/* Store Ratings Styles */
+.store-ratings {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.store-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.store-header h2 {
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+}
+
+.store-address {
+  color: #666;
+  margin: 0 0 1.5rem 0;
+}
+
+.rating-summary {
+  display: flex;
+  justify-content: center;
+}
+
+.average-rating {
+  text-align: center;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  min-width: 200px;
+}
+
+.rating-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  display: block;
+}
+
+.rating-max {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.rating-stars {
+  color: #f39c12;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.rating-count {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.ratings-list h3 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eee;
+}
+
+.ratings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.no-ratings {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Rating Card Styles */
+.rating-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.rating-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.user-info h4 {
+  margin: 0 0 0.25rem 0;
+  color: #2c3e50;
+}
+
+.user-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.rating-value {
+  text-align: right;
+}
+
+.rating-value .stars {
+  color: #f39c12;
+  font-size: 1.1rem;
+}
+
+.numeric-rating {
+  display: block;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.rating-comment {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border-left: 3px solid #eee;
+}
+
+.rating-comment p {
+  margin: 0;
+  font-style: italic;
+  color: #555;
+}
+
+.rating-footer {
+  text-align: right;
+}
+
+.timestamp {
+  color: #888;
+  font-size: 0.8rem;
+}
+
+/* Store Owner Profile Styles */
+.store-owner-profile {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.info-section {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.info-section h3 {
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #ddd;
+  color: #2c3e50;
+}
+
+.info-item {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.info-item label {
+  font-weight: bold;
+  min-width: 120px;
+  color: #2c3e50;
+}
+
+.store-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.store-rating .stars {
+  color: #f39c12;
+}
+
+.password-section {
+  border-top: 2px solid #eee;
+  padding-top: 1.5rem;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
+
+.form-group input {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-group small {
+  color: #666;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.update-password-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.update-password-btn:hover {
+  background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .dashboard-nav {
+    flex-direction: column;
+  }
+  
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+  
+  .rating-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .rating-value {
+    text-align: left;
+  }
+  
+  .info-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .info-item label {
+    min-width: unset;
+  }
+}
