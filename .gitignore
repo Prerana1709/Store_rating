@@ -1,0 +1,9 @@
+# Node modules
+frontend/node_modules/
+backend/node_modules/
+
+# Optional extras
+.env
+*.log
+dist/
+build/
